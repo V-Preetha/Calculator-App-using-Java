@@ -1,6 +1,6 @@
-# CalculatorApp
+# Calculator App
 
-**CalculatorApp** is a standalone **Java Swing calculator** with a modern, minimalistic UI built using **FlatLaf**.  
+**Calculator App** is a standalone **Java Swing calculator** with a modern, minimalistic UI built using **FlatLaf**.  
 It supports basic arithmetic operations and provides an intuitive interface for desktop users.
 
 ---
